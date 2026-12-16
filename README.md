@@ -14,7 +14,7 @@ A curated collection of some ready-to-use Docker Compose starter templates for l
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Casz4/Docker-templates-4-beginners-.git
    cd Docker-templates-4-beginners-
    ```
 2. Navigate to any template folder and check its `README.md`:
