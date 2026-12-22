@@ -9,6 +9,7 @@ A curated collection of some ready-to-use Docker Compose starter templates for l
 | [`postgres-pgadmin`](./postgres-pgadmin) | PostgreSQL 16 database + pgAdmin 4 web UI | `5432`, `5050` |
 | [`fastapi-starter`](./fastapi-starter) | Minimal Python FastAPI REST API with hot reload | `8000` |
 | [`nginx-static-site`](./nginx-static-site) | Lightweight Nginx Alpine web server for static sites & WebGL | `8080` |
+| [`laravel-mysql-starter`](./laravel-mysql-starter) | Laravel with PHP-FPM, Nginx and MySQL | `8081` |
 
 ## Start
 
