@@ -7,7 +7,7 @@ const port = process.env.PORT || 3000;
 const pool = new Pool({
   connectionString:
     process.env.DATABASE_URL ||
-    'postgres://app_user:app_password@localhost:5432/app_db',
+    'postgres://app_user:app_password@db:5432/app_db',
 });
 
 app.use(express.json());
